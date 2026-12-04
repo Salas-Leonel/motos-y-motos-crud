@@ -1,0 +1,3 @@
+# API del backend Node.js alojado en Render.
+# Reemplaza NOMBRE-DEL-SERVICIO por el subdominio real que Render te asigne.
+/api/*  https://NOMBRE-DEL-SERVICIO.onrender.com/api/:splat  200

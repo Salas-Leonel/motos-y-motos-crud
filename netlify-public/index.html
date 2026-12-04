@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Catálogo de motocicletas y servicios de Motos y Motos Premium Motorsport." name="description"/>
+<title>Inicio | Motos y Motos</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body class="page-home">
+<header class="site-header">
+<a aria-label="Motos y Motos, ir al inicio" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">M</span>
+<span class="brand-copy">
+<strong>MOTOS Y MOTOS</strong>
+<small>PREMIUM MOTORSPORT</small>
+</span>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú de navegación" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true" class="menu-icon"></span></button>
+<nav aria-label="Navegación principal" class="main-nav" id="menu-principal">
+<a class="nav-link activo" href="index.html">Inicio</a>
+<a class="nav-link" href="nosotros.html">Nosotros</a>
+<a class="nav-link" href="catalogo.html">Catálogo</a>
+<a class="nav-link" href="contacto.html">Contacto</a>
+<!-- Solo visible cuando hay sesión de administrador (ver script.js). -->
+<a class="nav-link nav-admin" href="administracion.html">Administración</a>
+</nav>
+<a class="button button-primary header-cta" href="catalogo.html">Explorar catálogo</a>
+<a class="button button-outline header-login" href="login.html" id="boton-sesion">Iniciar sesión</a>
+</header>
+<main><section aria-labelledby="hero-title" class="hero" id="inicio">
+<div class="hero-overlay"></div>
+<div class="hero-content container">
+<p class="eyebrow"><span></span> POTENCIA, ESTILO Y CONFIANZA</p>
+<h1 id="hero-title">ENCUENTRA LA MOTO<br/><span>QUE VA CONTIGO.</span></h1>
+<p class="hero-description">Explora modelos por estilo, revisa sus fichas técnicas y encuentra repuestos y servicios para seguir avanzando.</p>
+<form class="hero-search" id="form-busqueda-inicio">
+<input aria-label="Buscar una motocicleta" id="busqueda-inicio" placeholder="Busca marca, modelo o tipo de moto" type="search"/>
+<button aria-label="Buscar" type="submit">⌕</button>
+</form>
+<div class="hero-actions">
+<a class="button button-primary" href="catalogo.html">VER CATÁLOGO <span aria-hidden="true">→</span></a>
+<a class="button button-outline" href="contacto.html">CONTACTAR ASESOR</a>
+</div>
+<div aria-label="Características de la tienda" class="hero-highlights">
+<div><strong>36+</strong><span>Modelos de motos</span></div>
+<div><strong>6</strong><span>Estilos disponibles</span></div>
+<div><strong>24/7</strong><span>Atención digital</span></div>
+</div>
+</div>
+</section>
+<section aria-labelledby="home-discovery-title" class="home-discovery section">
+<div class="container">
+<div class="home-discovery-heading">
+<p class="eyebrow eyebrow-dark">— ENCUENTRA TU PRÓXIMA MOTO</p>
+<h2 id="home-discovery-title">EXPLORA POR <span>ESTILO</span></h2>
+<p>Compara alternativas para el trabajo, la ciudad y tus viajes. Encuentra también repuestos y accesorios para tu moto.</p>
+</div>
+<div class="home-category-grid">
+<a href="catalogo.html?categoria=full-chamba"><strong>FULL CHAMBA</strong><span>Economía para el día a día</span></a>
+<a href="catalogo.html?categoria=callejero"><strong>CALLEJERO</strong><span>Agilidad para la ciudad</span></a>
+<a href="catalogo.html?categoria=ejecutivo"><strong>EJECUTIVO</strong><span>Comodidad y estilo</span></a>
+<a href="catalogo.html?categoria=aventurero"><strong>AVENTURERO</strong><span>Listo para nuevas rutas</span></a>
+<a href="catalogo.html?categoria=deportivo"><strong>DEPORTIVO</strong><span>Diseño y rendimiento</span></a>
+<a href="catalogo.html?categoria=repuestos"><strong>REPUESTOS</strong><span>Lo que tu moto necesita</span></a>
+</div>
+<div class="home-bottom-cta"><span>¿Ya sabes qué estás buscando?</span><a class="button button-primary" href="catalogo.html">EXPLORAR CATÁLOGO →</a></div>
+<section aria-labelledby="brand-discovery-title" class="brand-discovery">
+<div class="brand-discovery-heading">
+<p class="eyebrow eyebrow-dark">— ENCUENTRA TU MARCA FAVORITA</p>
+<h2 id="brand-discovery-title">BUSCA TU MOTO <span>POR MARCA</span></h2>
+<p>Explora fabricantes disponibles en nuestro catálogo y encuentra el modelo que se adapta a ti.</p>
+</div>
+<form class="brand-search-form" id="form-busqueda-marca">
+<label class="sr-only" for="busqueda-marca">Buscar por marca o modelo</label>
+<input autocomplete="off" id="busqueda-marca" placeholder="Escribe una marca: Honda, Yamaha, Suzuki..." type="search"/>
+<button class="button button-dark" type="submit">BUSCAR MOTO →</button>
+</form>
+<div aria-label="Marcas destacadas" class="brand-chip-grid">
+<a href="catalogo.html?q=Honda">HONDA</a><a href="catalogo.html?q=Yamaha">YAMAHA</a>
+<a href="catalogo.html?q=Suzuki">SUZUKI</a><a href="catalogo.html?q=TVS">TVS</a>
+<a href="catalogo.html?q=Bajaj">BAJAJ</a><a href="catalogo.html?q=KTM">KTM</a>
+<a href="catalogo.html?q=CFMOTO">CFMOTO</a><a href="catalogo.html?q=Royal%20Enfield">ROYAL ENFIELD</a>
+<a href="catalogo.html?q=Kawasaki">KAWASAKI</a><a href="catalogo.html?q=Keeway">KEEWAY</a>
+</div>
+</section>
+<section aria-labelledby="financing-title" class="financing-section">
+<div class="financing-heading">
+<span aria-hidden="true" class="financing-mark"></span>
+<div><h2 id="financing-title">Solicitud de financiamiento</h2>
+<p>Identifícate colocando tu documento de identidad o carnet de extranjería</p></div>
+</div>
+<form class="financing-form" id="formulario-financiamiento" novalidate="">
+<div class="financing-grid financing-grid-three">
+<div class="financing-field"><label for="fin-nombres">Nombres y Apellidos <b>*</b></label><input id="fin-nombres" name="nombres" placeholder="Nombres completos" required="" type="text"/></div>
+<div class="financing-field"><label for="fin-correo">Correo Electrónico <b>*</b></label><input id="fin-correo" name="correo" placeholder="correo@ejemplo.com" required="" type="email"/></div>
+<div class="financing-field"><label for="fin-tipo-documento">Tipo de Documento <b>*</b></label><select id="fin-tipo-documento" name="tipoDocumento" required=""><option value="">Selecciona una opción</option><option>DNI</option><option>Carnet de Extranjería</option><option>Pasaporte</option></select></div>
+<div class="financing-field"><label for="fin-fecha">Fecha de Nacimiento</label><input aria-label="Elegir fecha" id="fin-fecha" name="fechaNacimiento" type="date"/></div>
+<div class="financing-field"><label for="fin-whatsapp">Whatsapp <b>*</b></label><input id="fin-whatsapp" name="whatsapp" placeholder="Número de WhatsApp" required="" type="tel"/></div>
+<div class="financing-field"><label for="fin-num-documento">Número de Documento <b>*</b></label><input id="fin-num-documento" inputmode="numeric" name="numeroDocumento" placeholder="Número de documento" required="" type="text"/></div>
+<div class="financing-field"><label for="fin-asesor">Nombre de tu Asesor</label><small>Te derivaremos con tu asesor para continuar con el proceso.</small><input id="fin-asesor" name="asesor" placeholder="Nombre del asesor (opcional)" type="text"/></div>
+<div class="financing-field"><label for="fin-situacion">¿Cuál es tu situación laboral? <b>*</b></label><select id="fin-situacion" name="situacionLaboral" required=""><option value="">Selecciona una opción</option><option>Dependiente</option><option>Independiente</option><option>Empresario</option><option>Trabajador informal</option><option>Estudiante</option><option>Otro</option></select></div>
+<div class="financing-field"><label for="fin-ciudad">Ciudad / Distrito</label><input id="fin-ciudad" name="ciudad" placeholder="Ej. Lima / Independencia" type="text"/></div>
+</div>
+<div class="financing-grid financing-grid-two">
+<div class="financing-field range-field"><label for="fin-inicial">Monto con el que cuentas para dar de inicial (en Soles) <b>*</b></label><small>Aceptamos desde S/1200 Soles de inicial</small><input id="fin-inicial" max="15000" min="1200" name="inicial" required="" step="100" type="range" value="1200"/><output for="fin-inicial" id="fin-inicial-valor">S/ 1,200</output></div>
+<div class="financing-field"><label for="fin-moto">¿Qué moto quieres financiar?</label><small>Solo financiamos lo que está en nuestra web.</small><input id="fin-moto" name="moto" placeholder="Escribe el modelo y Marca" type="text"/></div>
+</div>
+<div class="financing-field range-field income-field"><label for="fin-ingreso">¿Cuál es tu ingreso total mensual? (En Soles) <b>*</b></label><input id="fin-ingreso" max="20000" min="1200" name="ingresoMensual" required="" step="100" type="range" value="1200"/><output for="fin-ingreso" id="fin-ingreso-valor">S/ 1,200</output></div>
+<p class="financing-privacy">La información se utilizará únicamente para gestionar esta solicitud de demostración académica.</p>
+<button class="financing-submit" type="submit">ENVIAR SOLICITUD</button>
+<p aria-live="polite" class="financing-feedback" id="financiamiento-feedback" role="status"></p>
+</form>
+</section>
+</div>
+</section></main>
+
+<footer class="site-footer detailed-footer">
+<div class="container footer-columns">
+<div class="footer-brand-column"><a class="brand brand-footer" href="index.html"><span aria-hidden="true" class="brand-mark">M</span><span class="brand-copy"><strong>MOTOS Y MOTOS</strong><small>PREMIUM MOTORSPORT</small></span></a><p>Tu ruta comienza aquí. Motocicletas, repuestos, accesorios y orientación para encontrar lo que necesitas.</p></div>
+<div class="footer-column"><h3>Sede y ubicación</h3><p><strong>Sede Lima</strong></p><p>Av. Paseo de la República, 3361<br/>Lima, Perú</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paseo+de+la+Republica+3361+Lima+Peru" rel="noopener" target="_blank">Ver ubicación en Google Maps ↗</a></div>
+<div class="footer-column"><h3>Explora</h3><a href="nosotros.html">Nosotros</a><a href="catalogo.html">Catálogo de motos</a><a href="catalogo.html?categoria=repuestos">Repuestos y accesorios</a><a href="contacto.html">Contacto</a></div>
+<div class="footer-column"><h3>Soporte y redes</h3><p>WhatsApp: +51 910 234 567</p><p>Correo: contacto@motosymotos.pe</p><div class="footer-socials"><a aria-label="Facebook" href="https://www.facebook.com/" rel="noopener" target="_blank">Facebook</a><a aria-label="Instagram" href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a><a aria-label="TikTok" href="https://www.tiktok.com/" rel="noopener" target="_blank">TikTok</a></div></div>
+</div>
+<div class="container footer-bottom"><p>© <span id="anio-actual"></span> Motos y Motos. Proyecto académico — Taller de Programación Web.</p><a class="back-top" href="index.html">Volver al inicio ↑</a></div>
+</footer>
+</body>
+</html>

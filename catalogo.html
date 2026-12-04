@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Catálogo de motocicletas y servicios de Motos y Motos Premium Motorsport." name="description"/>
+<title>Catálogo | Motos y Motos</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body class="page-catalog">
+<header class="site-header">
+<a aria-label="Motos y Motos, ir al inicio" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">M</span>
+<span class="brand-copy">
+<strong>MOTOS Y MOTOS</strong>
+<small>PREMIUM MOTORSPORT</small>
+</span>
+</a>
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú de navegación" class="menu-toggle" id="menu-toggle" type="button"><span aria-hidden="true" class="menu-icon"></span></button>
+<nav aria-label="Navegación principal" class="main-nav" id="menu-principal">
+<a class="nav-link" href="index.html">Inicio</a>
+<a class="nav-link" href="nosotros.html">Nosotros</a>
+<a class="nav-link activo" href="catalogo.html">Catálogo</a>
+<a class="nav-link" href="contacto.html">Contacto</a>
+<!-- Solo visible cuando hay sesión de administrador (ver script.js). -->
+<a class="nav-link nav-admin" href="administracion.html">Administración</a>
+</nav>
+<a class="button button-primary header-cta" href="catalogo.html">Explorar catálogo</a>
+<a class="button button-outline header-login" href="login.html" id="boton-sesion">Iniciar sesión</a>
+</header>
+<main><section aria-labelledby="catalog-title" class="catalog-section section" id="catalogo">
+<div class="container">
+<div class="section-heading">
+<div>
+<p class="eyebrow eyebrow-dark">— EXPLORA NUESTRA OFERTA</p>
+<h2 id="catalog-title">CATÁLOGO <span>DINÁMICO</span></h2>
+<p class="section-intro">Busca motocicletas y servicios. La información se carga desde datos.json y se muestra automáticamente.</p>
+</div>
+<a class="button button-dark" href="administracion.html">Administrar registros <span aria-hidden="true">→</span></a>
+</div>
+<div aria-label="Filtros del catálogo" class="catalog-tools">
+<label class="search-control" for="buscador">
+<span aria-hidden="true">⌕</span>
+<input autocomplete="off" id="buscador" placeholder="Buscar por nombre o descripción..." type="search"/>
+</label>
+<label class="select-control" for="filtro-tipo">
+<span>Tipo</span>
+<select id="filtro-tipo">
+<option value="todos">Todos</option>
+<option value="producto">Productos</option>
+<option value="servicio">Servicios</option>
+</select>
+</label>
+<label class="select-control" for="filtro-categoria">
+<span>Categoría</span>
+<select id="filtro-categoria">
+<option value="todas">Todas las categorías</option>
+<option value="full-chamba">Full chamba</option>
+<option value="callejero">Callejero</option>
+<option value="ejecutivo">Ejecutivo</option>
+<option value="aventurero">Aventurero</option>
+<option value="deluxe">Deluxe</option>
+<option value="deportivo">Deportivo</option>
+<option value="servicio-tecnico">Servicio técnico</option>
+<option value="accesorios">Accesorios</option>
+<option value="repuestos">Repuestos</option>
+</select>
+</label>
+</div>
+<div class="catalog-meta">
+<p aria-live="polite" id="contador-catalogo">Cargando registros...</p>
+<p class="data-status" id="estado-datos">Preparando catálogo</p>
+</div>
+<div aria-live="polite" class="product-grid" id="catalogo-productos">
+<!-- Las tarjetas se generan desde JSON con JavaScript. -->
+</div>
+<p class="empty-state" hidden="" id="catalogo-vacio">No se encontraron registros con esos filtros.</p>
+</div>
+</section></main>
+<dialog aria-labelledby="modal-titulo" class="detail-dialog" id="modal-detalle">
+<div class="dialog-header">
+<div>
+<p class="eyebrow eyebrow-dark" id="modal-etiqueta">— DETALLE DEL REGISTRO</p>
+<h2 id="modal-titulo">Detalle</h2>
+</div>
+<button aria-label="Cerrar ventana" class="dialog-close" id="cerrar-modal" type="button">×</button>
+</div>
+<div class="dialog-content">
+<span class="detail-chip" id="modal-categoria">Categoría</span>
+<p class="dialog-description" id="modal-descripcion"></p>
+<div class="detail-grid">
+<p><span>Motor / detalle principal</span><strong id="modal-motor">—</strong></p>
+<p><span>Frenos / característica</span><strong id="modal-frenos">—</strong></p>
+<p><span>Suspensión / alcance</span><strong id="modal-suspension">—</strong></p>
+<p><span>Rendimiento / resultado</span><strong id="modal-rendimiento">—</strong></p>
+<p><span>Transmisión</span><strong id="modal-transmision">—</strong></p>
+<p><span>Potencia</span><strong id="modal-potencia">—</strong></p>
+<p><span>Enfriamiento</span><strong id="modal-enfriamiento">—</strong></p>
+<p><span>Llantas</span><strong id="modal-llantas">—</strong></p>
+<p><span>Capacidad del tanque</span><strong id="modal-tanque">—</strong></p>
+<p><span>Consumo</span><strong id="modal-consumo">—</strong></p>
+<p><span>Velocidad máxima</span><strong id="modal-velocidad">—</strong></p>
+<p><span>Encendido</span><strong id="modal-encendido">—</strong></p>
+<p><span>Tablero</span><strong id="modal-tablero">—</strong></p>
+</div>
+<div class="dialog-price-row">
+<span>Precio referencial</span>
+<strong id="modal-precio">S/ 0.00</strong>
+</div>
+</div>
+<div class="dialog-footer">
+<a class="button button-primary" href="contacto.html" id="modal-comprar">COMPRAR / CONSULTAR</a>
+<button class="button button-light" id="cerrar-modal-secundario" type="button">Cerrar</button>
+</div>
+</dialog>
+<footer class="site-footer detailed-footer">
+<div class="container footer-columns">
+<div class="footer-brand-column"><a class="brand brand-footer" href="index.html"><span aria-hidden="true" class="brand-mark">M</span><span class="brand-copy"><strong>MOTOS Y MOTOS</strong><small>PREMIUM MOTORSPORT</small></span></a><p>Tu ruta comienza aquí. Motocicletas, repuestos, accesorios y orientación para encontrar lo que necesitas.</p></div>
+<div class="footer-column"><h3>Sede y ubicación</h3><p><strong>Sede Lima</strong></p><p>Av. Paseo de la República, 3361<br/>Lima, Perú</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paseo+de+la+Republica+3361+Lima+Peru" rel="noopener" target="_blank">Ver ubicación en Google Maps ↗</a></div>
+<div class="footer-column"><h3>Explora</h3><a href="nosotros.html">Nosotros</a><a href="catalogo.html">Catálogo de motos</a><a href="catalogo.html?categoria=repuestos">Repuestos y accesorios</a><a href="contacto.html">Contacto</a></div>
+<div class="footer-column"><h3>Soporte y redes</h3><p>WhatsApp: +51 910 234 567</p><p>Correo: contacto@motosymotos.pe</p><div class="footer-socials"><a aria-label="Facebook" href="https://www.facebook.com/" rel="noopener" target="_blank">Facebook</a><a aria-label="Instagram" href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a><a aria-label="TikTok" href="https://www.tiktok.com/" rel="noopener" target="_blank">TikTok</a></div></div>
+</div>
+<div class="container footer-bottom"><p>© <span id="anio-actual"></span> Motos y Motos. Proyecto académico — Taller de Programación Web.</p><a class="back-top" href="index.html">Volver al inicio ↑</a></div>
+</footer>
+</body>
+</html>

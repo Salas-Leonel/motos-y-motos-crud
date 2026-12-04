@@ -1,0 +1,9 @@
+{
+  "name": "motos-y-motos-tpw",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proyecto académico Motos y Motos - CRUD con Node.js, API REST y JSON",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "engines": { "node": ">=18" }
+}

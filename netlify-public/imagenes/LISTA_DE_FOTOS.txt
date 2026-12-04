@@ -1,0 +1,49 @@
+FOTOS DEL CATÁLOGO — nombre de archivo para cada modelo
+
+Guarda cada foto en esta carpeta (imagenes/) con EXACTAMENTE el nombre indicado y extensión .jpg.
+Al recargar el catálogo, la tarjeta de cada moto mostrará su foto automáticamente.
+Tamaño recomendado: horizontal (4:3), unos 900 px de ancho.
+
+[x] = ya tiene foto asignada
+
+[x] TVS Sport 100                    -> tvs-sport-100.jpg
+[x] Bajaj Boxer 150                  -> bajaj-boxer-150.jpg
+[x] Honda CB125F                     -> honda-cb125f.jpg
+[x] Hero Eco 150                     -> hero-eco-150.jpg
+[x] Wanxin Work 125                  -> wanxin-work-125.jpg
+[x] Suzuki AX4                       -> suzuki-ax4.jpg
+[x] Yamaha FZ-S Fi V3                -> yamaha-fz-s-fi-v3.jpg
+[x] Pulsar NS 160                    -> pulsar-ns-160.jpg
+[x] Honda CB 190R                    -> honda-cb-190r.jpg
+[x] CFMOTO 150NK                     -> cfmoto-150nk.jpg
+[x] KTM Duke 200                     -> ktm-duke-200.jpg
+[x] Suzuki Gixxer 150                -> suzuki-gixxer-150.jpg
+[x] Vespa Primavera 125              -> vespa-primavera-125.jpg
+[x] Honda Elite 125                  -> honda-elite-125.jpg
+[x] Yamaha RayZR 125                 -> yamaha-rayzr-125.jpg
+[x] Keeway Cityblade 150             -> keeway-cityblade-150.jpg
+[x] Suzuki Burgman Street            -> suzuki-burgman-street.jpg
+[x] Hero Dash 125                    -> hero-dash-125.jpg
+[x] Outland 1250 X                   -> moto-6.jpg
+[x] Royal Enfield Himalayan 450      -> royal-enfield-himalayan-450.jpg
+[x] Honda CB500X                     -> honda-cb500x.jpg
+[x] KTM 390 Adventure                -> ktm-390-adventure.jpg
+[x] Suzuki V-Strom 250 SX            -> suzuki-v-strom-250-sx.jpg
+[x] CFMOTO 450MT                     -> cfmoto-450mt.jpg
+[x] Royal Enfield Classic 350        -> royal-enfield-classic-350.jpg
+[x] Honda Rebel 300                  -> honda-rebel-300.jpg
+[x] Benelli Imperiale 400            -> benelli-imperiale-400.jpg
+[x] Kawasaki Eliminator 500          -> kawasaki-eliminator-500.jpg
+[x] Keeway V-Cruise 125              -> keeway-v-cruise-125.jpg
+[x] Zontes 350G                      -> zontes-350g.jpg
+[x] Vulcan 1100 R                    -> moto-2.jpg
+[x] APEX 890 RS                      -> moto-3.jpg
+[x] Yamaha R3                        -> moto-5.jpg
+[x] Kawasaki Ninja 400               -> moto-1.jpg
+[x] KTM RC 390                       -> ktm-rc-390.jpg
+[x] Honda CBR 500R                   -> moto-4.jpg
+[ ] Pastillas de freno delanteras    -> pastillas-de-freno-delanteras.jpg
+[ ] Cadena de transmisión reforzada  -> cadena-de-transmision-reforzada.jpg
+[ ] Filtro de aire universal         -> filtro-de-aire-universal.jpg
+[ ] Bujía para motocicleta           -> bujia-para-motocicleta.jpg
+[ ] Espejos retrovisores (par)       -> espejos-retrovisores-par.jpg

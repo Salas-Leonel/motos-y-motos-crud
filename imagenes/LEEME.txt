@@ -1,0 +1,7 @@
+CARPETA DE IMÁGENES
+
+Puedes guardar aquí fotografías optimizadas si prefieres administrarlas manualmente.
+El campo imagen de cada objeto en datos.json puede contener una ruta relativa, por ejemplo:
+"imagen": "imagenes/tvs-sport-100.jpg"
+
+La opción más sencilla es cargar la foto desde administracion.html: abre Editar en el registro, selecciona la fotografía y guarda los cambios. En ese caso la imagen se conserva en el localStorage de ese navegador.
