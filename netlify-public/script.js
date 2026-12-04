@@ -954,7 +954,7 @@ function configurarEventos() {
                 return;
             }
             const mensaje = `Hola, soy ${nombre}. Mi teléfono es ${telefono}. Consulta: ${consulta || "Deseo información sobre sus productos y servicios."}`;
-            window.open(`https://wa.me/51910234567?text=${encodeURIComponent(mensaje)}`, "_blank", "noopener");
+            window.open(`https://wa.me/51988700863?text=${encodeURIComponent(mensaje)}`, "_blank", "noopener");
         });
     }
 
